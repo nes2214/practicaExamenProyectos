@@ -1,0 +1,20 @@
+{
+  "name": "bioinformatics-api",
+  "version": "1.1.0",
+  "description": "API de projectes de bioinformàtica amb BLAST, Biopython i altres eines",
+  "main": "api.js",
+  "scripts": {
+    "start": "node api.js",
+    "dev": "nodemon api.js"
+  },
+  "author": "Miquel Amorós",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.6",
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
