@@ -91,5 +91,65 @@
 
   </main>
 
+  <!-- Modal d'edició (PUT) -->
+  <div id="edit-modal" class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50">
+    <div class="bg-white rounded-2xl shadow-xl p-6 w-full max-w-xl mx-4">
+
+      <div class="flex justify-between items-center mb-4">
+        <h2 class="text-xl font-bold text-blue-700">Editar Projecte</h2>
+        <button id="edit-modal-close" class="text-gray-400 hover:text-gray-600 text-2xl leading-none">&times;</button>
+      </div>
+
+      <form id="editForm" class="flex flex-col gap-4">
+        <input type="hidden" id="edit-id">
+
+        <div>
+          <label class="font-semibold">Nom:</label>
+          <input type="text" id="edit-name" maxlength="50"
+            class="w-full border rounded-lg px-3 py-2 mt-1">
+          <div class="text-red-500 text-sm" id="edit-nameError"></div>
+        </div>
+
+        <div>
+          <label class="font-semibold">Descripció:</label>
+          <textarea id="edit-description" rows="4" maxlength="200"
+            class="w-full border rounded-lg px-3 py-2 mt-1"></textarea>
+          <div class="text-red-500 text-sm" id="edit-descriptionError"></div>
+        </div>
+
+        <div>
+          <label class="font-semibold">Categoria:</label>
+          <select id="edit-category" class="w-full border rounded-lg px-3 py-2 mt-1">
+            <option value="">Selecciona</option>
+            <option value="eines">Eines</option>
+            <option value="llibreria">Llibreria</option>
+            <option value="recursos">Recursos</option>
+          </select>
+          <div class="text-red-500 text-sm" id="edit-categoryError"></div>
+        </div>
+
+        <div>
+          <label class="font-semibold">Any:</label>
+          <input type="number" id="edit-year" min="1990" max="2025"
+            class="w-full border rounded-lg px-3 py-2 mt-1">
+          <div class="text-red-500 text-sm" id="edit-yearError"></div>
+        </div>
+
+        <div class="flex gap-3 justify-end mt-2">
+          <button type="button" id="edit-modal-close-btn"
+            class="px-5 py-2 rounded-lg border hover:bg-gray-100 text-sm"
+            onclick="document.getElementById('edit-modal').classList.add('hidden')">
+            Cancel·lar
+          </button>
+          <button type="submit"
+            class="bg-yellow-500 text-white px-6 py-2 rounded-lg hover:bg-yellow-600 text-sm">
+            Guardar canvis
+          </button>
+        </div>
+
+      </form>
+    </div>
+  </div>
+
 </body>
 </html>
